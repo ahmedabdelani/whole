@@ -1,0 +1,299 @@
+/* Landing */
+.hero {
+  padding-block: clamp(40px, 8vw, 88px);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .hero__grid {
+    grid-template-columns: 1.25fr 0.95fr;
+  }
+}
+
+.hero__kicker {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: var(--space-3);
+}
+
+.hero__lead {
+  margin-top: var(--space-4);
+  font-size: 1.08rem;
+  max-width: 58ch;
+  color: var(--ink-2);
+}
+
+.hero__actions {
+  margin-top: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.hero__panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.section {
+  padding-block: clamp(36px, 6vw, 68px);
+  border-bottom: 1px solid var(--line);
+}
+
+.section:last-of-type {
+  border-bottom: 0;
+}
+
+.dim-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.dim-card__index {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.public-footer {
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--line);
+  background: var(--paper-2);
+}
+
+.public-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+/* Auth password meter */
+.pw-meter {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--paper-2);
+  overflow: hidden;
+}
+
+.pw-meter__fill {
+  height: 100%;
+  background: var(--danger);
+  transition: width 160ms ease, background-color 160ms ease;
+}
+
+.pw-meter__fill[data-level="2"] { background: var(--warn); }
+.pw-meter__fill[data-level="3"],
+.pw-meter__fill[data-level="4"] { background: var(--ok); }
+
+/* KPI stat card */
+.kpi {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi__label {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.kpi__value {
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi__def {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* Lesson prose */
+.prose {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 68ch;
+  font-size: 1.03rem;
+}
+
+.lesson-video {
+  width: 100%;
+  border-radius: var(--radius);
+  background: #14150f;
+  aspect-ratio: 16 / 9;
+}
+
+.lesson-cover {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+/* Workout timer */
+.timer-box {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.timer-box__clock {
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--primary);
+}
+
+/* Assessment & Progress dimension rows */
+.dim-score {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dim-score__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.delta-up { color: var(--ok); font-weight: 700; }
+.delta-down { color: var(--danger); font-weight: 700; }
+.delta-flat { color: var(--muted); font-weight: 600; }
+
+/* Client permanent code block */
+.code-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--paper-2);
+  font-weight: 700;
+  font-size: 1.08rem;
+  letter-spacing: 0.06em;
+}
+
+/* Worksheet repeatable row table */
+.ws-row-card {
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Six-month revenue chart (plain CSS/SVG) */
+.rev-chart {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-3);
+  align-items: end;
+  min-height: 200px;
+  padding-top: var(--space-4);
+}
+
+.rev-chart__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.rev-chart__val {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.rev-chart__bar-wrap {
+  width: 100%;
+  max-width: 56px;
+  height: 140px;
+  background: var(--paper-2);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.rev-chart__bar {
+  width: 100%;
+  background: var(--primary);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  min-height: 4px;
+}
+
+.rev-chart__label {
+  font-size: 0.78rem;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+/* Legal / Help readable prose */
+.legal-article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding-block: var(--space-6);
+}
+
+.legal-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* Onboarding step indicator */
+.step-dots {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.step-dot {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.step-dot--active {
+  background: var(--primary);
+}

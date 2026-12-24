@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14150f" media="(prefers-color-scheme: dark)" />
+    <title>WHOLE — لا يوجد اتصال</title>
+    <style>
+      :root { --paper:#faf6ee; --surface:#fffdf8; --ink:#1d1c18; --muted:#6e6759; --line:#e5dbc9; --primary:#2c4a3b; --on-primary:#fdfbf6; }
+      @media (prefers-color-scheme: dark) {
+        :root { --paper:#14150f; --surface:#1f2119; --ink:#f2eee3; --muted:#9a9384; --line:#32352b; --primary:#8fbfa5; --on-primary:#12170f; }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+        background: var(--paper); color: var(--ink);
+        font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; line-height: 1.75;
+      }
+      .card {
+        max-width: 440px; width: 100%; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 14px; padding: 28px; text-align: center;
+      }
+      .mark { font-weight: 700; letter-spacing: .08em; color: var(--primary); margin-bottom: 12px; }
+      h1 { margin: 0 0 8px; font-size: 1.35rem; }
+      p { margin: 0 0 16px; color: var(--muted); }
+      .en { direction: ltr; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: .95rem; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+      button {
+        min-height: 44px; padding: 10px 20px; border: 0; border-radius: 8px; cursor: pointer;
+        background: var(--primary); color: var(--on-primary); font: inherit; font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="mark" dir="ltr">WHOLE</div>
+      <h1>لا يوجد اتصال بالإنترنت</h1>
+      <p>هذه الصفحة غير محفوظة على جهازك بعد. أعد المحاولة عندما يعود الاتصال.</p>
+      <button type="button" onclick="location.reload()">إعادة المحاولة / Retry</button>
+      <div class="en">
+        <strong>You are offline.</strong> This page is not cached on your device yet. Try again when your connection returns.
+      </div>
+    </main>
+  </body>
+</html>
